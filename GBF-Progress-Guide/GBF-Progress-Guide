@@ -1,0 +1,32 @@
+GBF-Progress-Guide/
+
+index.html
+
+/css
+    style.css
+    flow.css
+
+/js
+    app.js
+    flow.js
+    menu.js
+
+/data
+    fire.json
+    water.json
+    earth.json
+    wind.json
+    light.json
+    dark.json
+
+/pages
+    fire.html
+    water.html
+    earth.html
+    wind.html
+    light.html
+    dark.html
+    weapon.html
+    revenant.html
+
+/images
